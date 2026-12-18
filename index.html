@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Local Experiments Drive</title>
+<style>:root{color-scheme:light dark;--paper:#fafaf6;--ink:#202b29;--dim:#596661;--line:#d6ddd7;--accent:#176044}
+@media(prefers-color-scheme:dark){:root{--paper:#131c19;--ink:#edf3ed;--dim:#bccac2;--line:#32423b;--accent:#9ddbc1}}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif;margin:0 auto;max-width:780px;padding:0 6vw 48px}header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:14px}header{padding:30px 0 23px;border-bottom:1px solid var(--line)}header a:first-child{font-weight:650;color:var(--ink);text-decoration:none}main{padding:54px 0 40px}h1,h2{line-height:1.2;letter-spacing:-.035em}h1{font-size:clamp(34px,5vw,46px);margin:0 0 25px}h2{font-size:23px;margin:36px 0 8px}p{margin:0 0 16px}a{color:var(--accent);text-underline-offset:3px}footer{border-top:1px solid var(--line);padding-top:20px;color:var(--dim)}code{font-size:.93em}.lead{font-size:20px;color:var(--dim)}</style>
+</head>
+<body>
+<header><a href="./">Local Experiments Drive</a><a href="privacy.html">Privacy policy</a></header>
+<main>
+<h1>Local Experiments Drive</h1>
+<p class="lead">A personal Mac utility for archiving completed work in the owner's Google Drive and reopening files on demand.</p>
+<h2>How the archive works</h2>
+<p>Active projects stay on the Mac. After a project has been idle, a scheduled task copies its eligible files to a private Drive folder, preserving the folder structure. The utility checks file contents before replacing large local copies with read-only links.</p>
+<p>The owner can open a file from its original location or restore an editable local copy. Project notes and a searchable index stay on the Mac.</p>
+<h2>Why it needs Google Drive access</h2>
+<p>The utility uses rclone and requests the <code>drive.file</code> permission to create archive folders, upload and verify files, keep prior versions and retrieve selected material. Google sign-in starts from the owner's Mac.</p>
+<p>This site provides documentation only. It hosts no project files and has no sign-in form. Read the <a href="privacy.html">privacy policy</a> for details on data handling and removal.</p>
+</main>
+<footer><span>Personal desktop application</span><a href="https://myaccount.google.com/connections">Manage Google access</a></footer>
+</body>
+</html>
